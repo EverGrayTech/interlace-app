@@ -1,0 +1,18 @@
+{
+  "template": "https://github.com/EverGrayTech/package_templates.git",
+  "commit": "0b5471eeacbfcace1373316aefff1deac030d3fd",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "full_name": "Allen Rose",
+      "email": "RoseAllenM@gmail.com",
+      "package_name": "Interlace App",
+      "package_slug": "interlace",
+      "package_url": "https://github.com/EverGrayTech/interlace-app.git",
+      "description": "React frontend for Interlace project management service.",
+      "_template": "https://github.com/EverGrayTech/package_templates.git",
+      "_commit": "0b5471eeacbfcace1373316aefff1deac030d3fd"
+    }
+  },
+  "directory": "python"
+}
