@@ -1,59 +1,27 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Coverage & Testing
-.cache
-.cover
-.coverage
-.coverage.*
-coverage.xml
-.pytest_cache
-.ruff_cache
+# Logs
+logs
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
 # Distribution & Packaging
-build/
-env/
-develop-eggs/
-dist/
-downloads/
-*.egg
-*.egg-info/
-.eggs/
-eggs/
-.env
-lib/
-lib64/
-node_modules/
-.packagecutter
-parts/
-Pipfile*
-.Python
-.python-version
-sdist/
-.tox/*
-tox_base_config
-var/
-wheels/
-
-# Documentation
-docs/_*
-docs/src/*
-/site
+dist
+dist-ssr
+node_modules
+*.local
 
 # IDEs
 .idea/
 .vscode/
 .worktrees/
-*~
-
-# OS
 .DS_Store
 Thumbs.db
-
-# Virtual Environments
-ENV/
-.venv
-venv/
+*~
+*.njsproj
+*.ntvs*
+*.sln
+*.suo
+*.sw?
